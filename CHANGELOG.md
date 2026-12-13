@@ -4,7 +4,9 @@ This file documents changes to [ivoyager_units](https://github.com/ivoyager/ivoy
 
 File format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-## [0.2.3] - UNRELEASED
+## [v0.2.3] - 2026-12-13
+
+Released using Godot 4.8.
 
 ### Added
 * The IVUnits template declares, in `AUTOMATION_USER_PROPERTIES`, the unit constants an automation client, a user's assistant included, reads to convert to and from internal units.
@@ -91,7 +93,7 @@ Released using Godot 4.3.
 
 This plugin resulted from splitting the now-depreciated [Table Importer](https://github.com/ivoyager/ivoyager_table_importer) (v0.0.9) into two plugins: [Tables](https://github.com/ivoyager/ivoyager_tables) (v0.0.1) and [Units](https://github.com/ivoyager/ivoyager_units) (v0.0.1).
 
-[0.2.3]: https://github.com/ivoyager/ivoyager_units/compare/v0.1.2...HEAD
+[v0.2.3]: https://github.com/ivoyager/ivoyager_units/compare/v0.1.2...v0.2.3
 [v0.1.2]: https://github.com/ivoyager/ivoyager_units/compare/v0.1.1...v0.1.2
 [v0.1.1]: https://github.com/ivoyager/ivoyager_units/compare/v0.1...v0.1.1
 [v0.1]: https://github.com/ivoyager/ivoyager_units/compare/v0.0.4...v0.1
